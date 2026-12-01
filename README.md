@@ -8,7 +8,7 @@ Me chamo Yhllan Sant Ana tenho 23 anos e sou natural de Belmonte. Concluí o ens
         <img 
             alt="Total de estrelas" 
             title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/Larissakich?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+            src="https://custom-icon-badges.demolab.com/github/stars/Yhllansantana-create?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
         />
     </a>
     <a href="https://github.com/Yhllansantana-create?tab=followers">
