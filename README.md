@@ -1,7 +1,7 @@
 ## 👩🏻‍💻 Yhllan Sant ana
 **`Estudante de Programação`**
 
-Me chamo Yhllan Sant Ana tenho 23 anos e sou natural de Belmonte. Concluí o ensino médio no C.E.P.R.A. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na ESTACIO. Meu perfil pessoal no Instagram é "[Yhllan](https://www.instagram.com/yhllan?knvt=OTZheHg3eTBhamxo)".
+Me chamo Yhllan Sant Ana tenho 23 anos e sou natural de Belmonte. Concluí o ensino médio no C.E.P.R.A. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Estácio. Meu perfil pessoal no Instagram é "[Yhllan](https://www.instagram.com/yhllan?knvt=OTZheHg3eTBhamxo)".
 
   </a> 
     <a href="https://github.com/yhllan-dev?tab=repositories&sort=stargazers">
